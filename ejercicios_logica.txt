@@ -1,0 +1,29 @@
+# Ejercicio 1
+Expresión original: 
+$a || ($b && ($c || ($d && $e)));
+
+Negamos la expresión aplicando las leyes de De Morgan (lógica matemática) de manera iterativa:
+
+- || se convierte en &&
+
+- && se convierte en ||
+
+- Cada variable se niega individualmente
+
+Solución:
+!$a && (!$b || (!$c && (!$d || !$e)))
+
+
+# Ejercicio 2
+
+$max_almohadillas = 5; // Número máximo en la línea central
+
+for ($fila = 1; $fila < 2 * $max_almohadillas; ++$fila) 
+{
+    // Calculamos el número de almohadillas y espacios en la fila actual
+    $n_almohadillas = ($fila <= $max_almohadillas) ? $fila : 2 * $max_almohadillas - $fila;
+    $n_espacios = $max_almohadillas - $n_almohadillas;                  
+
+    // Imprimimos la fila completa en una sola línea
+    echo str_repeat(" ", $n_espacios) . str_repeat("#", $n_almohadillas) . "\n";
+}
