@@ -1,0 +1,24 @@
+1. Abrimos phpMyAdmin desde XAMPP:  http://localhost/phpmyadmin
+
+2. En la columna que lista las base de datos, hacemos clic en "Nueva" y creamos pruebas_practicas.
+
+3. Seleccionamos la base de datos recién creada.
+
+4. En la pestaña SQL dentro de pruebas_practicas escribimos el siguiente código para crear la tabla TEST_CLIENTS:
+
+CREATE TABLE TEST_CLIENTS (
+    ID INT AUTO_INCREMENT PRIMARY KEY,
+    NAME VARCHAR(255),
+    ADDRESS VARCHAR(255),
+    DESCRIPTION TEXT,
+    TELF VARCHAR(255),
+    TYPE CHAR(1)
+);
+
+
+5. Hacemos clic en Continuar para ejecutar la consulta y que se cree la tabla.
+
+6. Por último, vamos a la pestaña Cuentas de usuario -> Agregar cuenta de usuario:
+
+- Usuario: pruebajr
+- Contraseña: pruebajr
